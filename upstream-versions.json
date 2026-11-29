@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-26T15:53:46.095723+00:00",
+  "updated_at": "2026-11-29T23:24:38.298366+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
-    "commit": "bfee69d10cceef87b7125155645b4d03091ac6ac",
-    "commit_short": "bfee69d",
-    "commit_date": "2026-11-26T02:29:40Z",
-    "commit_subject": "Adjust elemental inversion cap after testing",
+    "commit": "c93b63b494cb6751ce61648eacb2d8f1b4fcce0b",
+    "commit_short": "c93b63b",
+    "commit_date": "2026-11-29T20:02:47Z",
+    "commit_subject": "Update skill tree update documentation to refer to skilltree-export repo",
     "latest_release_tag": "v2.69.0",
     "simple_graphic_version": "v2.5.6",
     "version": "2.69.0"
