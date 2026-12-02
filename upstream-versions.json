@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:24:38.298366+00:00",
+  "updated_at": "2026-12-02T09:35:53.739447+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "601768bd105869618c3d6581b883e5d7aeec91b2",
-    "commit_short": "601768bd1",
-    "commit_date": "2026-11-10T01:28:18Z",
-    "commit_subject": "Update DLLs to SimpleGraphic-v2.5.6 (#2586)",
+    "commit": "5b1fd93cb70fa032c8ad8643bf7cd9b8d55d55c1",
+    "commit_short": "5b1fd93",
+    "commit_date": "2026-12-02T04:59:28Z",
+    "commit_subject": "Add support for Baryanic Leylines (Disciple of Varashta) (#1804)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.23.1"
