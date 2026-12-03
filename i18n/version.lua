@@ -10,9 +10,9 @@
 local version = {
 	edition = "ARPG-Life Edition",
 	version = "2.69.0-arpg1",
-	buildDate = "2026-12-02",
+	buildDate = "2026-12-03",
 	upstreamCommitPoE1 = "c93b63b",
-	upstreamCommitPoE2 = "5b1fd93",
+	upstreamCommitPoE2 = "97b8e1d",
 	upstreamTagPoE1 = "v2.69.0",
 	upstreamTagPoE2 = "v2.49.3",
 	versionPoE1 = "2.69.0",
