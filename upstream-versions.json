@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03T13:58:07.023191+00:00",
+  "updated_at": "2026-12-06T04:29:48.745977+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
-    "commit": "c93b63b494cb6751ce61648eacb2d8f1b4fcce0b",
-    "commit_short": "c93b63b",
-    "commit_date": "2026-11-29T20:02:47Z",
-    "commit_subject": "Update skill tree update documentation to refer to skilltree-export repo",
+    "commit": "f3cc432cdbb74ac3bd71f6f13ad6dc33037a656a",
+    "commit_short": "f3cc432",
+    "commit_date": "2026-12-06T04:27:48Z",
+    "commit_subject": "Fix crash from Impossible Escape mod on a jewel without a radius (#10639)",
     "latest_release_tag": "v2.69.0",
     "simple_graphic_version": "v2.5.6",
     "version": "2.69.0"
