@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-06T04:29:48.745977+00:00",
+  "updated_at": "2026-12-06T14:45:57.985608+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
-    "commit": "f3cc432cdbb74ac3bd71f6f13ad6dc33037a656a",
-    "commit_short": "f3cc432",
-    "commit_date": "2026-12-06T04:27:48Z",
-    "commit_subject": "Fix crash from Impossible Escape mod on a jewel without a radius (#10639)",
+    "commit": "55021d35f0c4c60a34a5abc3408966fe219a4174",
+    "commit_short": "55021d3",
+    "commit_date": "2026-12-06T04:46:58Z",
+    "commit_subject": "Update manifest.xml",
     "latest_release_tag": "v2.69.0",
     "simple_graphic_version": "v2.5.6",
-    "version": "2.69.0"
+    "version": "2.69.1"
   },
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
