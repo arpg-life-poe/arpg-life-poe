@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:50:02.187592+00:00",
+  "updated_at": "2026-12-08T17:18:16.651287+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -7,20 +7,20 @@
     "commit_short": "55021d3",
     "commit_date": "2026-12-06T04:46:58Z",
     "commit_subject": "Update manifest.xml",
-    "latest_release_tag": "v2.69.0",
+    "latest_release_tag": "v2.69.1",
     "simple_graphic_version": "v2.5.6",
     "version": "2.69.1"
   },
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "85a2b8dbe5b4cfe7b9cd13f5b0e7bf61b64f3326",
-    "commit_short": "85a2b8d",
-    "commit_date": "2026-12-08T01:13:55Z",
-    "commit_subject": "Fix being able to path through sockets with weapon set active (#2624)",
+    "commit": "21ac9e2b0a6bef4c2ff5bf0124a442c000b80bcc",
+    "commit_short": "21ac9e2",
+    "commit_date": "2026-12-08T15:46:00Z",
+    "commit_subject": "Remove errant line from manifest",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
-    "version": "0.23.1"
+    "version": "0.24.0"
   },
   "simple_graphic": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-SimpleGraphic.git",
