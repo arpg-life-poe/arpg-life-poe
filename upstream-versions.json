@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:45:57.985608+00:00",
+  "updated_at": "2026-12-08T05:50:02.187592+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "97b8e1d340ec2a498ac15818885033a1c6370236",
-    "commit_short": "97b8e1d",
-    "commit_date": "2026-12-03T03:09:45Z",
-    "commit_subject": "Apply passive block to blockable spell hits (#2609)",
+    "commit": "85a2b8dbe5b4cfe7b9cd13f5b0e7bf61b64f3326",
+    "commit_short": "85a2b8d",
+    "commit_date": "2026-12-08T01:13:55Z",
+    "commit_subject": "Fix being able to path through sockets with weapon set active (#2624)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.23.1"
