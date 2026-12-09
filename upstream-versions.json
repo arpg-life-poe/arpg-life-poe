@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:57:22.097824+00:00",
+  "updated_at": "2026-12-09T19:31:52.780489+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "5bd7b0bfec2ee9d3054848f477ea9c94897d84a9",
-    "commit_short": "5bd7b0b",
-    "commit_date": "2026-12-09T02:53:31Z",
-    "commit_subject": "Update Critical Weakness for PoE2 1.0 (#2659)",
+    "commit": "0ed218c5477844352ee8b1465ae895a64245a6e1",
+    "commit_short": "0ed218c",
+    "commit_date": "2026-12-09T10:08:31Z",
+    "commit_subject": "Mark config conditions that something else already grants (#2637)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.24.0"
