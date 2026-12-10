@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:31:52.780489+00:00",
+  "updated_at": "2026-12-10T11:45:03.744371+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "0ed218c5477844352ee8b1465ae895a64245a6e1",
-    "commit_short": "0ed218c",
-    "commit_date": "2026-12-09T10:08:31Z",
-    "commit_subject": "Mark config conditions that something else already grants (#2637)",
+    "commit": "8909711e5eb8ff5fd212d4787eb84cf1f380eb1c",
+    "commit_short": "8909711",
+    "commit_date": "2026-12-10T10:13:51Z",
+    "commit_subject": "Add per damage type Max Hit to power stat options (#2555)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.24.0"
