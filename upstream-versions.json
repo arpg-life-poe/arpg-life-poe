@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:45:03.744371+00:00",
+  "updated_at": "2026-12-11T04:52:16.635739+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "8909711e5eb8ff5fd212d4787eb84cf1f380eb1c",
-    "commit_short": "8909711",
-    "commit_date": "2026-12-10T10:13:51Z",
-    "commit_subject": "Add per damage type Max Hit to power stat options (#2555)",
+    "commit": "b2daddb68760058a2011ce7d49307ce256b8f713",
+    "commit_short": "b2daddb",
+    "commit_date": "2026-12-11T02:33:50Z",
+    "commit_subject": "Add Empowered Sparks II (#2690)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.24.0"
