@@ -869,6 +869,12 @@ class DictionaryBuilder:
             "Druid": "Друид",
             "Oracle": "Оракул",
             "Shaman": "Шаман",
+            "Duelist": "Дуэлянт",
+            "Master at Arms": "Мастер оружия",
+            "Knight": "Рыцарь",
+            "Shadow": "Тень",
+            "Assassin": "Убийца",
+            "Infiltrator": "Лазутчик",
         }
         for en, ru in classes_poe2.items():
             self.poe2_dict[en] = ru
@@ -1004,8 +1010,8 @@ class DictionaryBuilder:
                 if norm_key(en) != en:
                     self.poe2_dict[norm_key(en)] = ru
 
-        # 7. Passive Tree (Skill Trees/0.5.0/data.json + nodes_to_translate.json + custom_translations.json)
-        tree2_data = load_json(os.path.join(POE2_TREE_DIR, "Skill Trees", "0.5.0", "data.json")) or {}
+        # 7. Passive Tree (Skill Trees/1.0.0/data.json + nodes_to_translate.json + custom_translations.json)
+        tree2_data = load_json(os.path.join(POE2_TREE_DIR, "Skill Trees", "1.0.0", "data.json")) or {}
         data2_nodes = tree2_data.get("nodes", {})
 
         nt2 = load_json(os.path.join(POE2_TREE_DIR, "nodes_to_translate.json")) or {}
@@ -1031,7 +1037,7 @@ class DictionaryBuilder:
                 self.add_affix_template(en_c, ru_c, game="poe2")
 
         # Load PoB2 0_5/tree.lua
-        pob2_nodes = parse_pob_tree_nodes(os.path.join(POB2_SRC, "TreeData", "0_5", "tree.lua"))
+        pob2_nodes = parse_pob_tree_nodes(os.path.join(POB2_SRC, "TreeData", "1_0", "tree.lua"))
         print(f"  PoB2 0_5 tree.lua parsed: {len(pob2_nodes)} nodes")
 
         matched_pob2_names = 0
@@ -1359,7 +1365,7 @@ class DictionaryBuilder:
 
         # --- AUDIT POE 2 ---
         print("\n--- Auditing Path of Building (PoE 2) ---")
-        pob2_nodes = parse_pob_tree_nodes(os.path.join(POB2_SRC, "TreeData", "0_5", "tree.lua"))
+        pob2_nodes = parse_pob_tree_nodes(os.path.join(POB2_SRC, "TreeData", "1_0", "tree.lua"))
         pob2_names_total = 0
         pob2_names_ok = 0
         pob2_stats_total = 0
