@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:38:51.295386+00:00",
+  "updated_at": "2026-12-13T07:08:10.521192+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "76a451c47424c483ed5efb1e90d8ce1db524119a",
-    "commit_short": "76a451c",
-    "commit_date": "2026-12-12T09:00:28Z",
-    "commit_subject": "Fix triggers broken by 1.0 export (#2747)",
+    "commit": "868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9",
+    "commit_short": "868135a",
+    "commit_date": "2026-12-12T23:15:29Z",
+    "commit_subject": "Report unrecognised skills and supports on character import (#2769)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.25.0"
