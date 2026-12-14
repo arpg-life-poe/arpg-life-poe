@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:08:10.521192+00:00",
+  "updated_at": "2026-12-14T23:40:38.225746+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,13 +14,13 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9",
-    "commit_short": "868135a",
-    "commit_date": "2026-12-12T23:15:29Z",
-    "commit_subject": "Report unrecognised skills and supports on character import (#2769)",
+    "commit": "3d6df1a6600976d50131baa5698e606f31e51db5",
+    "commit_short": "3d6df1a",
+    "commit_date": "2026-12-14T08:12:06Z",
+    "commit_subject": "Release 0.26.0 (#2819)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
-    "version": "0.25.0"
+    "version": "0.26.0"
   },
   "simple_graphic": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-SimpleGraphic.git",
