@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T08:11:35.279817+00:00",
+  "updated_at": "2026-12-16T20:28:24.583824+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
-    "commit": "55021d35f0c4c60a34a5abc3408966fe219a4174",
-    "commit_short": "55021d3",
-    "commit_date": "2026-12-06T04:46:58Z",
-    "commit_subject": "Update manifest.xml",
+    "commit": "cf0ab206182edaa900295504079614d497258a1f",
+    "commit_short": "cf0ab20",
+    "commit_date": "2026-12-16T09:29:26Z",
+    "commit_subject": "[pob2-port] Add coding agent instructions and pull request contribution guidelines (#10677)",
     "latest_release_tag": "v2.69.1",
     "simple_graphic_version": "v2.5.6",
     "version": "2.69.1"
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "bad4982d1ea62cfdaab8c7ddc50628cd16ce2f81",
-    "commit_short": "bad4982",
-    "commit_date": "2026-12-16T02:13:23Z",
-    "commit_subject": "[port] Add item type icons and (equipped) text to items tab (#2856)",
+    "commit": "732031fad4a21147c6f15c3d18cb553a32c1d537",
+    "commit_short": "732031f",
+    "commit_date": "2026-12-16T19:07:56Z",
+    "commit_subject": "Fix the ModCache check always passing without checking anything (#2872)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.26.0"
