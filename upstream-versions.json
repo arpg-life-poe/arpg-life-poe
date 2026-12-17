@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:28:24.583824+00:00",
+  "updated_at": "2026-12-17T03:39:42.852292+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "732031fad4a21147c6f15c3d18cb553a32c1d537",
-    "commit_short": "732031f",
-    "commit_date": "2026-12-16T19:07:56Z",
-    "commit_subject": "Fix the ModCache check always passing without checking anything (#2872)",
+    "commit": "01b8050f86f9bb5ec4680b0e27106b343ed95b48",
+    "commit_short": "01b8050",
+    "commit_date": "2026-12-17T03:08:49Z",
+    "commit_subject": "Infer baseFlags from skill data instead of manual tags (#2750)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.26.0"
