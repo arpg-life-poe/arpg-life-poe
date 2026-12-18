@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:39:42.852292+00:00",
+  "updated_at": "2026-12-18T02:53:41.749713+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "01b8050f86f9bb5ec4680b0e27106b343ed95b48",
-    "commit_short": "01b8050",
-    "commit_date": "2026-12-17T03:08:49Z",
-    "commit_subject": "Infer baseFlags from skill data instead of manual tags (#2750)",
+    "commit": "18719539359dcfdc7a8121d88dbc6c2ca60ad816",
+    "commit_short": "1871953",
+    "commit_date": "2026-12-18T01:07:02Z",
+    "commit_subject": "Fix issue form labels not matching repo labels (#2902)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.26.0"
