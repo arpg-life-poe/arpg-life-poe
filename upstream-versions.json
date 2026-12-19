@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:50:42.151581+00:00",
+  "updated_at": "2026-12-19T20:38:33.927802+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
-    "commit_short": "2e216b1",
-    "commit_date": "2026-12-18T22:09:34Z",
-    "commit_subject": "Add support for some 1.0 uniques (#2876)",
+    "commit": "d4ce5b85cbfbaa5b504bfa1aadb6c3e46d367f22",
+    "commit_short": "d4ce5b8",
+    "commit_date": "2026-12-19T20:20:39Z",
+    "commit_subject": "Add support for Pale Sovereign's Demand (#2854)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.26.0"
