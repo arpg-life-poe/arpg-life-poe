@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:32:54.945657+00:00",
+  "updated_at": "2026-12-20T11:16:30.747626+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,13 +14,13 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "ce38506610c879247e771e0ff37223e1bd9ace59",
-    "commit_short": "ce38506",
-    "commit_date": "2026-12-19T23:36:06Z",
-    "commit_subject": "Remove L from icon (#2965)",
+    "commit": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+    "commit_short": "fe64d19",
+    "commit_date": "2026-12-20T08:02:22Z",
+    "commit_subject": "Release 0.27.0 (#2975)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
-    "version": "0.26.0"
+    "version": "0.27.0"
   },
   "simple_graphic": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-SimpleGraphic.git",
