@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:38:33.927802+00:00",
+  "updated_at": "2026-12-20T02:32:54.945657+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "d4ce5b85cbfbaa5b504bfa1aadb6c3e46d367f22",
-    "commit_short": "d4ce5b8",
-    "commit_date": "2026-12-19T20:20:39Z",
-    "commit_subject": "Add support for Pale Sovereign's Demand (#2854)",
+    "commit": "ce38506610c879247e771e0ff37223e1bd9ace59",
+    "commit_short": "ce38506",
+    "commit_date": "2026-12-19T23:36:06Z",
+    "commit_subject": "Remove L from icon (#2965)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.26.0"
