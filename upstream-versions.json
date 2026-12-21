@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:16:30.747626+00:00",
+  "updated_at": "2026-12-21T02:50:41.690038+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "fe64d19f40608af7595d4a737441c7651aa33e2f",
-    "commit_short": "fe64d19",
-    "commit_date": "2026-12-20T08:02:22Z",
-    "commit_subject": "Release 0.27.0 (#2975)",
+    "commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+    "commit_short": "4ca8cb2",
+    "commit_date": "2026-12-20T23:17:44Z",
+    "commit_subject": "Fix importing item-triggered skills with socketed supports (#2979)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.27.0"
