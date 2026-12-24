@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T12:52:50.846329+00:00",
+  "updated_at": "2026-12-24T22:16:23.527916+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
     "commit": "11929ff38506da149e3c4b1f1926a8291eee1267",
     "commit_short": "11929ff",
-    "commit_date": "2026-12-18T21:25:07Z",
-    "commit_subject": "Update Discord names",
+    "commit_date": "2026-12-24T05:51:02Z",
+    "commit_subject": "Fix error when the Calcs tab search contains ( or [ (#10664)",
     "latest_release_tag": "v2.69.1",
     "simple_graphic_version": "v2.5.6",
     "version": "2.69.1"
@@ -14,13 +14,13 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "b949cfcb0de85effa68285cc86835b081a545258",
-    "commit_short": "b949cfc",
-    "commit_date": "2026-12-24T03:49:58Z",
-    "commit_subject": "Update generic Exposure to 30% (#3057)",
+    "commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
+    "commit_short": "cce19dd",
+    "commit_date": "2026-12-24T13:48:53Z",
+    "commit_subject": "Fix spelling of evadable",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
-    "version": "0.28.0"
+    "version": "0.28.1"
   },
   "simple_graphic": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-SimpleGraphic.git",
