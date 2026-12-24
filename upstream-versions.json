@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T03:50:47.927622+00:00",
+  "updated_at": "2026-12-24T12:52:50.846329+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
-    "commit": "440bbac6f362c08eaa53d3488f64f2a9e95ee645",
-    "commit_short": "440bbac",
+    "commit": "11929ff38506da149e3c4b1f1926a8291eee1267",
+    "commit_short": "11929ff",
     "commit_date": "2026-12-18T21:25:07Z",
     "commit_subject": "Update Discord names",
     "latest_release_tag": "v2.69.1",
@@ -14,13 +14,13 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "02d3f0ef5d577c3e758611369f430afb1a54e99a",
-    "commit_short": "02d3f0e",
+    "commit": "b949cfcb0de85effa68285cc86835b081a545258",
+    "commit_short": "b949cfc",
     "commit_date": "2026-12-24T03:49:58Z",
     "commit_subject": "Update generic Exposure to 30% (#3057)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
-    "version": "0.27.0"
+    "version": "0.28.0"
   },
   "simple_graphic": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-SimpleGraphic.git",
