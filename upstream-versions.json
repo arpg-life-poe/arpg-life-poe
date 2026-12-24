@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:47:06.079786+00:00",
+  "updated_at": "2026-12-24T03:50:47.927622+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "253ac8a8f8c1025aadfff9aa19175c06a7dcfb76",
-    "commit_short": "253ac8a",
-    "commit_date": "2026-12-20T23:17:44Z",
-    "commit_subject": "Fix importing item-triggered skills with socketed supports (#2979)",
+    "commit": "02d3f0ef5d577c3e758611369f430afb1a54e99a",
+    "commit_short": "02d3f0e",
+    "commit_date": "2026-12-24T03:49:58Z",
+    "commit_subject": "Update generic Exposure to 30% (#3057)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.27.0"
