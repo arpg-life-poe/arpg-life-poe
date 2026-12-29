@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:04:47.987229+00:00",
+  "updated_at": "2026-12-29T22:54:10.193225+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
-    "commit_short": "cce19dd",
-    "commit_date": "2026-12-24T13:48:53Z",
-    "commit_subject": "Fix spelling of evadable",
+    "commit": "74d3d22770864285e358535d6b43d078f92ee34c",
+    "commit_short": "74d3d22",
+    "commit_date": "2026-12-29T22:13:47Z",
+    "commit_subject": "Fix Spectre Spirit reservation costs for 1.0 (#3133)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.28.1"
