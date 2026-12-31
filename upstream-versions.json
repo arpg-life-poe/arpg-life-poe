@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:16:06.983489+00:00",
+  "updated_at": "2026-12-31T13:34:17.466544+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "1c42e596f2306aa6a456bae393bdf51070f0472b",
-    "commit_short": "1c42e59",
-    "commit_date": "2026-12-30T08:31:06Z",
-    "commit_subject": "Fix Kalandra ring, corrupted mods, and limbs not counting for affinities (#3104)",
+    "commit": "c44049862d8f0de19fe9e32f665bc098a0c2cfc4",
+    "commit_short": "c440498",
+    "commit_date": "2026-12-31T08:52:22Z",
+    "commit_subject": "Fix Leylines' buff not applying more damage (#2751)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.28.1"
