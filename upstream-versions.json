@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:16:06.735575+00:00",
+  "updated_at": "2027-01-01T14:01:41.071353+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "53eff2106d4e7c92de07bbcca86c1a19486d4fc3",
-    "commit_short": "53eff21",
-    "commit_date": "2027-01-01T03:19:42Z",
-    "commit_subject": "Fix quality on skills granted by items (#2577)",
+    "commit": "fcd1c1804309f949c2f6d117757f3b172666729e",
+    "commit_short": "fcd1c18",
+    "commit_date": "2027-01-01T08:40:20Z",
+    "commit_subject": "Fix default attacks attaching to wrong weapon (#3143)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.28.1"
