@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:53:56.658189+00:00",
+  "updated_at": "2027-01-01T04:16:06.735575+00:00",
   "poe1": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git",
     "branch": "dev",
@@ -14,10 +14,10 @@
   "poe2": {
     "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "66a0eb82fc49797a5cca1a7fa8eb23fea1099409",
-    "commit_short": "66a0eb8",
-    "commit_date": "2026-12-31T22:37:56Z",
-    "commit_subject": "Show the active ascendancy's nodes in the center of the tree (#3218)",
+    "commit": "53eff2106d4e7c92de07bbcca86c1a19486d4fc3",
+    "commit_short": "53eff21",
+    "commit_date": "2027-01-01T03:19:42Z",
+    "commit_subject": "Fix quality on skills granted by items (#2577)",
     "latest_release_tag": "v2.49.3",
     "simple_graphic_version": "v2.5.6",
     "version": "0.28.1"
